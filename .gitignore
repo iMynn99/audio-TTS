@@ -1,0 +1,5 @@
+*.wav
+*.tmp
+__pycache__/
+.DS_Store
+.vercel/
